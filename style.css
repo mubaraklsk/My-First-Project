@@ -1,0 +1,92 @@
+*{
+    margin: 0%;
+    font-family: "Roboto", sans-serif;
+}
+header{
+    padding-bottom: 100px;
+}
+.div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    position: fixed;
+    z-index: 1;
+    gap: 200px;
+    padding: 2% 18% 2% 3.1%;
+    background-color:#36312e;
+}
+
+ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    padding-left: 40%;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    text-decoration: underline 1px solid yellow;
+    transition: 0.5s;
+}
+
+/* .First-Section */
+.First-Section{
+    background-image: url(images/strict.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-bottom: 100px;
+}
+
+/* second-section */
+.first-div{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+                                 /* Animation */
+span{
+    background: linear-gradient(hsl(0, 0%, 100%), #000);
+    background-repeat: no-repeat;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-size: 0%;
+}
+span:first-child{
+    animation: textcolor1 4s linear infinite alternate;
+
+}
+@keyframes textcolor1 {
+    0%{
+        background-size: 0%;
+    }
+     50%{
+        background-size: 100%;
+    }
+     100%{
+        background-size: 100%;
+    }
+}
+
+/* Third-Section */
+.Third-Section{
+    background-color: whitesmoke;
+    padding-bottom: 50px;
+}
+
+/* Last-Section */
+.Last-Section{
+    background-image:url(images/images\ \(4\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+ 
